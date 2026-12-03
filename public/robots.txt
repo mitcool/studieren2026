@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# Admin area and authentication
+Disallow: /admin/
+Disallow: /login
+Disallow: /forgot-password
+Disallow: /reset-password/
+
+# API and personal, per-visitor pages
+Disallow: /api/
+Disallow: /calculator-result
+
+Sitemap: https://www.promotionsberatung.net/sitemap.xml

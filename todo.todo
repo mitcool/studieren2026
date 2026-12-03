@@ -1,0 +1,29 @@
+☐ Set the security headers (CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy) and extend HSTS to one year.
+☐ Disable isRemoteEnabled in dompdf 0.8.6 or update the library.
+☐ Update jQuery 3.3.1 and Bootstrap 4.1.3.
+✔ Replace the placeholder “dummy text used for equal text rows” in the registration window. @done(26-11-19 13:15)
+✔ Remove the 2021/2022 scholarship pop-up and its four broken icons. @done(26-11-19 13:15)
+☐ Update the media kit PDF and remove “2023” from the headline.
+✔ Forum- Remove the “NEW” label from Covid-19. @done(26-11-19 12:39)
+✔ Fix the topic links containing forum// on all 171 German forum pages. @done(26-11-19 12:47)
+
+✔ Company directory- Delete the test listings dimitar-test, dimitar-company, and admin. @done(26-11-19 12:54)
+☐ Fix the HTTP 500 errors on 13 company profiles.
+☐ Shop — Fix the HTTP 500 errors on the checkout pages and test the purchase process.
+✔ Fix broken links- /contact-us in the FAQ @done(26-11-19 13:35)
+☐ /terms-must-haves in the customer information section
+✔ /product/student-cookbook on the blog @done(26-11-19 13:26)
+☐
+☐ Broken images — Replace six images, including two university logos.
+☐ Data- Create German-language URLs for 2,061 degree programs.
+☐ Correct 1,241 German-language degree program URLs with a slash (/) issue.
+
+✔ German sitemap- Remove 2,293 duplicate entries. @done(26-11-20 08:32)
+✔ Remove 20 English-language URLs. @done(26-11-19 14:56)
+☐ Fix 18 country pages that return HTTP 404.
+☐ Add the last modification date.
+
+☐ Search engines and server- Remove invisible text from the main headings.
+✔ Remove HTML tags (<p>) from the short descriptions used for Google. This affects 65% of degree programs. @done(26-11-19 13:16)
+✔ Fix the infinite loop at /index.php. @done(26-11-19 14:25)
+☐ Configure browser caching for CSS, JavaScript, and images.

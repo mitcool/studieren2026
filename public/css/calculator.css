@@ -1,0 +1,252 @@
+/* The checkbox container */
+.checkbox-container {
+  display: block;
+  position: relative;
+  padding-left: 35px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  font-size: 22px;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+/* Hide the browser's default checkbox */
+.checkbox-container input[type="checkbox"] {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+  height: 0;
+  width: 0;
+}
+/* Create a custom checkbox */
+.checkbox-container .checkmark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 25px;
+  width: 25px;
+  border: solid 2px grey;
+}
+/* On mouse-over, add a grey background color */
+.checkbox-container span:hover ~ .checkmark {
+	background-color: #ccc;
+}
+.checkbox-container input:hover ~ .checkmark {
+  background-color: #ccc;
+}
+/* When the checkbox is checked, add a grey background */
+.checkbox-container input:checked ~ .checkmark {
+  background-color: #ccc;
+}
+/* Create the checkmark/indicator (hidden when not checked) */
+.checkbox-container .checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+/* Show the checkmark when checked */
+.checkbox-container input:checked ~ .checkmark:after {
+  display: block;
+}
+/* Style the checkmark/indicator */
+.checkbox-container .checkmark:after {
+  left: 9px;
+  top: 5px;
+  width: 5px;
+  height: 10px;
+  border: solid black;
+  border-width: 0 1px 1px 0;
+  -webkit-transform: rotate(45deg);
+  -ms-transform: rotate(45deg);
+  transform: rotate(45deg);
+}	
+.checkbox-container span {
+	vertical-align: super;
+	color:#3D3D3D;
+}
+.prev-btn-degrees,
+.prev-btn-marks,
+.prev-btn-specialty,
+.prev-btn-language,
+.prev-btn-experience, 
+.prev-btn-references,
+.prev-btn-publications,
+.prev-btn-workshops {
+	background-color: #F2F2F2!important;
+	color: black!important;
+	border: 1px solid grey!important;
+}
+.next-btn-degrees:focus,
+.next-btn-marks:focus,
+.next-btn-specialty:focus,
+.next-btn-language:focus,
+.next-btn-experience:focus,
+.next-btn-references:focus,
+.next-btn-publications:focus,
+.next-btn-workshops:focus,
+.prev-btn-degrees:focus,
+.prev-btn-marks:focus,
+.prev-btn-specialty:focus,
+.prev-btn-language:focus,
+.prev-btn-experience:focus, 
+.prev-btn-references:focus,
+.prev-btn-publications:focus,
+.prev-btn-workshops:focus{
+	box-shadow: none!important;
+}
+.prev-btn-degrees:hover,
+.prev-btn-marks:hover,
+.prev-btn-specialty:hover,
+.prev-btn-language:hover,
+.prev-btn-experience:hover,
+.prev-btn-references:hover,
+.prev-btn-publications:hover,
+.prev-btn-workshops:hover{
+	background-color: #8080800d!important;
+}
+.display-none {
+	display: none;
+}
+.display-flex {
+	display: flex;
+}
+input[name="specialty_comment"],
+input[name="experience_years[]"],
+input[name="references_count"],
+input[name="publication_counts[]"],
+input[name="workshops_count"] {
+	border-top: none;
+	border-left: none;
+	border-right: none;
+	width: 80%;
+	font-size: 18px;
+	opacity: 0.6;
+	display: block;
+}
+input[name="specialty_comment"]:disabled,
+input[name="publication_counts[]"]:disabled {
+	background-color: #fff;
+}
+.publication-check {
+	background-color: #cccccc75;
+}
+select[name="lang_level[]"] {
+	display: block;
+	padding: 5px 40px 5px 10px;
+	font-size: 16px;
+	margin: 10px 0px;
+}
+#btn_row a,
+#btn_row button {
+	border-radius: 30px;
+	width: 140px;
+	font-size: 18px;
+}
+#btn_row a {
+	color: #CCCCCC;
+	background-color: #fff;
+	border: 1px solid #CCCCCC;
+}
+#btn_row button {
+	border: none;
+}
+.fs-18px {
+	font-size: 18px;
+}
+#main_container {
+	margin-top: 150px;
+	min-height: 700px;
+}
+.progress-container {
+	height: 2px;
+	background-color: #E5E5E5;
+	padding: 0px;
+}
+.progress-bar {
+	width: 12.5%;
+	height: 100%;
+	background-color: #64809A;
+}
+#chance_heading {
+	color:#707070;
+	font-size: 24px;
+}
+/* Alert modal */
+#alertModal .content {
+	background-color: white;
+	padding: 50px 0px;
+	font-family: initial;
+	font-size: 20px;
+	border-radius: 20px;
+}
+#alertModal .modal-dialog {
+	pointer-events: all;
+}
+#alertModal span {
+	cursor: pointer;
+    position: absolute;
+    top: 0px;
+    right: 10px;
+    font-size: 30px;
+}
+/* Chance Result page */
+#img_container {
+	margin-top: 100px;
+	padding: 0px;
+}
+#img_container img {
+	width: 100%;
+	height: auto;
+}
+#content_container {
+	min-height: 300px;
+	padding: 60px 0px 80px 0px;
+}
+#content_container .col-md-8 {
+	font-size: 18px;
+}
+#contact_us_btn,
+#appointment_btn {
+	width: 170px; 
+	padding: 10px 0px;
+	border-radius: 0px;
+	border: 2px solid black;
+	background-color: #FFEDB5;
+	box-shadow: none;
+}
+#contact_us_btn:hover,
+#appointment_btn:hover {
+	background-color: #ffd7b5cc!important;
+}
+@media(max-width: 575px) {
+	.checkbox-container span {
+		font-size: 16px;
+	}
+	#btn_row a,
+	#btn_row button {
+		font-size: 14px;
+		width: 100px;
+	}
+}
+@media(max-width: 767px) {
+	#contact_us_btn {
+		margin-bottom: 20px;
+	}
+	#content_container .result-text {
+		padding: 0px 50px;
+		font-size: 15px;
+	}
+}
+#chance_back_btn {
+	width: 170px;
+    padding: 10px 0px;
+    border-radius: 0px;
+    border: 2px solid black;
+    background-color: #FFEDB5;
+    box-shadow: none;
+    color: black;
+}
+#chance_back_btn:hover {
+    background-color: #ffd7b5cc!important;
+}

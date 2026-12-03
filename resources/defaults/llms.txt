@@ -1,0 +1,28 @@
+# Promotionsberatung.net
+
+> Promotionsberatung.net is a doctoral advisory service. It presents doctoral programs (PhD, DBA and other doctorates), explains how to get admitted and what the requirements are, and publishes news, facts and press releases about doctoral studies. The site is available in English and German.
+
+Use the pages below for accurate information about the programs and the service. A full list of URLs, including every program, article and press release, is in the [sitemap](https://www.promotionsberatung.net/sitemap.xml).
+
+## Main pages
+
+- [Home](https://www.promotionsberatung.net/): Overview of the service and featured doctoral programs
+- [Doctoral programs](https://www.promotionsberatung.net/doctoral-programs): All doctoral programs, each with its own detail page
+- [Chances calculator](https://www.promotionsberatung.net/calculator): Interactive check of whether a doctorate is a realistic option for you
+- [FAQ](https://www.promotionsberatung.net/faq): Questions and answers about doing a doctorate
+- [Recognition of foreign doctorates](https://www.promotionsberatung.net/legal): Recognition of foreign doctoral degrees in Germany, Austria and Switzerland
+- [Becoming a professor](https://www.promotionsberatung.net/professorship): Paths to a professorship at a university
+- [Contact](https://www.promotionsberatung.net/contact): How to get in touch with the advisory team
+
+## Articles and news
+
+- [News Explorer](https://www.promotionsberatung.net/news-explorer): News and articles about doctoral degrees
+- [Facts Hub](https://www.promotionsberatung.net/facts-hub): Facts and background information about doctoral studies
+- [Press releases](https://www.promotionsberatung.net/press-releases): Official press releases
+
+## Optional
+
+- [Imprint](https://www.promotionsberatung.net/imprint): Company and legal information
+- [Privacy policy](https://www.promotionsberatung.net/privacy-policy)
+- [Terms of use](https://www.promotionsberatung.net/terms-of-use)
+- [Accessibility](https://www.promotionsberatung.net/accessibility)
